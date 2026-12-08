@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <rect width="32" height="32" rx="8" fill="#ff6a3d"/>
+  <g fill="#140f0c">
+    <circle cx="4.6" cy="17.4" r="2"/>
+    <path d="M5.4 20.4C5.2 16.4 6.2 13.2 8.4 11.8 9.2 11.3 10.1 11.1 11.2 11.1H15.1L16.7 15.4 25 15.8C26 15.9 26.6 16.4 26.6 17.4V20.4Z"/>
+    <circle cx="9.3" cy="23.4" r="3.5"/>
+    <circle cx="22.9" cy="23.4" r="3.5"/>
+    <rect x="13.6" y="21.5" width="3.8" height="1.2" rx=".4"/>
+    <rect x="27.7" y="20.4" width="1.6" height="1.1" rx=".4"/>
+  </g>
+  <g fill="#140f0c" stroke="#ff6a3d" stroke-width=".7" stroke-linejoin="round">
+    <path d="M3.5 23C4.1 20.1 6.4 18.5 9.3 18.5 12.2 18.5 14.2 20.2 14.8 23Z"/>
+    <path d="M16.3 23C17 19.9 19.6 18.4 22.7 18.4 25.8 18.4 28.1 20.1 28.9 23Z"/>
+  </g>
+  <g fill="#ff6a3d">
+    <path d="M7.9 15.3C7.9 14 8.2 13.1 8.8 12.6 9.2 12.3 9.6 12.2 10.2 12.2H11.5V15.3Z"/>
+    <path d="M12.4 12.2H14.4L15.4 15.3H12.4Z"/>
+    <rect x="25.4" y="16.6" width=".5" height="3.3" rx=".2"/>
+    <rect x="19.6" y="16.6" width="3.2" height=".45" rx=".2"/>
+    <circle cx="9.3" cy="23.4" r="1.8"/>
+    <circle cx="22.9" cy="23.4" r="1.8"/>
+  </g>
+  <g fill="#140f0c"><circle cx="9.3" cy="23.4" r=".8"/><circle cx="22.9" cy="23.4" r=".8"/><circle cx="27.8" cy="16.6" r="1.15"/></g>
+</svg>

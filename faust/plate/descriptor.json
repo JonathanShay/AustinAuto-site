@@ -1,0 +1,20 @@
+{
+    "identifier": "fr.grame.faust.dattorro plate",
+    "name": "Dattorro Plate",
+    "vendor": "Faust User",
+    "description": "Jon Dattorro-s classic plate reverb",
+    "version": "1.0.0",
+    "apiVersion": "2.0.0",
+    "keywords": [],
+    "isInstrument": false,
+    "website": "",
+    "hasAudioInput": true,
+    "hasAudioOutput": true,
+    "hasMidiInput": true,
+    "hasMidiOutput": false,
+    "faustMeta": {
+        "poly": false,
+        "fft": false,
+        "effect": null
+    }
+}

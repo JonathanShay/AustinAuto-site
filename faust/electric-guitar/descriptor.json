@@ -1,0 +1,20 @@
+{
+    "identifier": "fr.grame.faust.electric guitar",
+    "name": "Electric Guitar",
+    "vendor": "Faust User",
+    "description": "Plucked electric guitar physical model (Faust physmodels), tuning-corrected",
+    "version": "1.0.0",
+    "apiVersion": "2.0.0",
+    "keywords": [],
+    "isInstrument": true,
+    "website": "",
+    "hasAudioInput": false,
+    "hasAudioOutput": true,
+    "hasMidiInput": true,
+    "hasMidiOutput": false,
+    "faustMeta": {
+        "poly": true,
+        "fft": false,
+        "effect": null
+    }
+}

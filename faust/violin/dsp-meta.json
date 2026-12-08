@@ -1,0 +1,432 @@
+{
+    "name": "Violin",
+    "filename": "violin",
+    "version": "2.84.3",
+    "compile_options": "-lang wasm-e -fpga-mem-th 4 -ct 1 -es 1 -mcd 16 -mdd 1024 -mdy 33 -single -ftz 2",
+    "library_list": [
+        "/usr/share/faust/stdfaust.lib",
+        "/usr/share/faust/physmodels.lib",
+        "/usr/share/faust/signals.lib",
+        "/usr/share/faust/maths.lib",
+        "/usr/share/faust/platform.lib",
+        "/usr/share/faust/basics.lib",
+        "/usr/share/faust/oscillators.lib",
+        "/usr/share/faust/routes.lib",
+        "/usr/share/faust/delays.lib",
+        "/usr/share/faust/filters.lib"
+    ],
+    "include_pathnames": [
+        "/faust/user/inc0",
+        "/share/faust",
+        "/usr/local/share/faust",
+        "/usr/share/faust",
+        "."
+    ],
+    "size": 295180,
+    "code": "WG5gAlQ8Hw==",
+    "inputs": 0,
+    "outputs": 2,
+    "meta": [
+        {
+            "basics.lib/name": "Faust Basic Element Library"
+        },
+        {
+            "basics.lib/version": "1.22.0"
+        },
+        {
+            "compile_options": "-lang wasm-e -fpga-mem-th 4 -ct 1 -es 1 -mcd 16 -mdd 1024 -mdy 33 -single -ftz 2"
+        },
+        {
+            "delays.lib/fdelay4:author": "Julius O. Smith III"
+        },
+        {
+            "delays.lib/fdelayltv:author": "Julius O. Smith III"
+        },
+        {
+            "delays.lib/name": "Faust Delay Library"
+        },
+        {
+            "delays.lib/version": "1.2.0"
+        },
+        {
+            "description": "Bowed-string physical model (Faust physmodels), tuning-corrected"
+        },
+        {
+            "filename": "violin"
+        },
+        {
+            "filters.lib/fir:author": "Julius O. Smith III"
+        },
+        {
+            "filters.lib/fir:copyright": "Copyright (C) 2003-2019 by Julius O. Smith III <jos@ccrma.stanford.edu>"
+        },
+        {
+            "filters.lib/fir:license": "MIT-style STK-4.3 license"
+        },
+        {
+            "filters.lib/iir:author": "Julius O. Smith III"
+        },
+        {
+            "filters.lib/iir:copyright": "Copyright (C) 2003-2019 by Julius O. Smith III <jos@ccrma.stanford.edu>"
+        },
+        {
+            "filters.lib/iir:license": "MIT-style STK-4.3 license"
+        },
+        {
+            "filters.lib/lowpass0_highpass1": "MIT-style STK-4.3 license"
+        },
+        {
+            "filters.lib/name": "Faust Filters Library"
+        },
+        {
+            "filters.lib/resonbp:author": "Julius O. Smith III"
+        },
+        {
+            "filters.lib/resonbp:copyright": "Copyright (C) 2003-2019 by Julius O. Smith III <jos@ccrma.stanford.edu>"
+        },
+        {
+            "filters.lib/resonbp:license": "MIT-style STK-4.3 license"
+        },
+        {
+            "filters.lib/tf2:author": "Julius O. Smith III"
+        },
+        {
+            "filters.lib/tf2:copyright": "Copyright (C) 2003-2019 by Julius O. Smith III <jos@ccrma.stanford.edu>"
+        },
+        {
+            "filters.lib/tf2:license": "MIT-style STK-4.3 license"
+        },
+        {
+            "filters.lib/tf2s:author": "Julius O. Smith III"
+        },
+        {
+            "filters.lib/tf2s:copyright": "Copyright (C) 2003-2019 by Julius O. Smith III <jos@ccrma.stanford.edu>"
+        },
+        {
+            "filters.lib/tf2s:license": "MIT-style STK-4.3 license"
+        },
+        {
+            "filters.lib/version": "1.7.1"
+        },
+        {
+            "maths.lib/author": "GRAME"
+        },
+        {
+            "maths.lib/copyright": "GRAME"
+        },
+        {
+            "maths.lib/license": "LGPL with exception"
+        },
+        {
+            "maths.lib/name": "Faust Math Library"
+        },
+        {
+            "maths.lib/version": "2.9.0"
+        },
+        {
+            "name": "Violin"
+        },
+        {
+            "options": "[midi:on][nvoices:12]"
+        },
+        {
+            "oscillators.lib/name": "Faust Oscillator Library"
+        },
+        {
+            "oscillators.lib/version": "1.7.0"
+        },
+        {
+            "physmodels.lib/name": "Faust Physical Models Library"
+        },
+        {
+            "physmodels.lib/version": "1.2.0"
+        },
+        {
+            "platform.lib/name": "Generic Platform Library"
+        },
+        {
+            "platform.lib/version": "1.3.0"
+        },
+        {
+            "routes.lib/name": "Faust Signal Routing Library"
+        },
+        {
+            "routes.lib/version": "1.2.0"
+        },
+        {
+            "signals.lib/name": "Faust Signal Routing Library"
+        },
+        {
+            "signals.lib/version": "1.6.0"
+        }
+    ],
+    "ui": [
+        {
+            "type": "vgroup",
+            "label": "violin",
+            "items": [
+                {
+                    "type": "hgroup",
+                    "label": "midi",
+                    "meta": [
+                        {
+                            "0": ""
+                        }
+                    ],
+                    "items": [
+                        {
+                            "type": "hslider",
+                            "label": "freq",
+                            "varname": "fHslider2",
+                            "shortname": "freq",
+                            "address": "/violin/midi/freq",
+                            "index": 262212,
+                            "meta": [
+                                {
+                                    "0": ""
+                                },
+                                {
+                                    "style": "knob"
+                                }
+                            ],
+                            "init": 440,
+                            "min": 50,
+                            "max": 1000,
+                            "step": 0.01
+                        },
+                        {
+                            "type": "hslider",
+                            "label": "bend",
+                            "varname": "fHslider3",
+                            "shortname": "bend",
+                            "address": "/violin/midi/bend",
+                            "index": 262216,
+                            "meta": [
+                                {
+                                    "1": ""
+                                },
+                                {
+                                    "hidden": "1"
+                                },
+                                {
+                                    "midi": "pitchwheel"
+                                },
+                                {
+                                    "style": "knob"
+                                }
+                            ],
+                            "init": 0,
+                            "min": -2,
+                            "max": 2,
+                            "step": 0.01
+                        },
+                        {
+                            "type": "hslider",
+                            "label": "gain",
+                            "varname": "fHslider6",
+                            "shortname": "gain",
+                            "address": "/violin/midi/gain",
+                            "index": 262248,
+                            "meta": [
+                                {
+                                    "2": ""
+                                },
+                                {
+                                    "style": "knob"
+                                }
+                            ],
+                            "init": 0.6,
+                            "min": 0,
+                            "max": 1,
+                            "step": 0.01
+                        },
+                        {
+                            "type": "hslider",
+                            "label": "envAttack",
+                            "varname": "fHslider7",
+                            "shortname": "envAttack",
+                            "address": "/violin/midi/envAttack",
+                            "index": 262252,
+                            "meta": [
+                                {
+                                    "3": ""
+                                },
+                                {
+                                    "style": "knob"
+                                }
+                            ],
+                            "init": 1,
+                            "min": 0,
+                            "max": 30,
+                            "step": 0.01
+                        },
+                        {
+                            "type": "hslider",
+                            "label": "sustain",
+                            "varname": "fHslider4",
+                            "shortname": "sustain",
+                            "address": "/violin/midi/sustain",
+                            "index": 262224,
+                            "meta": [
+                                {
+                                    "4": ""
+                                },
+                                {
+                                    "hidden": "1"
+                                },
+                                {
+                                    "midi": "ctrl 64"
+                                },
+                                {
+                                    "style": "knob"
+                                }
+                            ],
+                            "init": 0,
+                            "min": 0,
+                            "max": 1,
+                            "step": 1
+                        }
+                    ]
+                },
+                {
+                    "type": "hgroup",
+                    "label": "bow",
+                    "meta": [
+                        {
+                            "1": ""
+                        }
+                    ],
+                    "items": [
+                        {
+                            "type": "hslider",
+                            "label": "pressure",
+                            "varname": "fHslider9",
+                            "shortname": "pressure",
+                            "address": "/violin/bow/pressure",
+                            "index": 270512,
+                            "meta": [
+                                {
+                                    "0": ""
+                                },
+                                {
+                                    "midi": "ctrl 1"
+                                },
+                                {
+                                    "style": "knob"
+                                }
+                            ],
+                            "init": 0.5,
+                            "min": 0,
+                            "max": 1,
+                            "step": 0.01
+                        },
+                        {
+                            "type": "hslider",
+                            "label": "position",
+                            "varname": "fHslider1",
+                            "shortname": "position",
+                            "address": "/violin/bow/position",
+                            "index": 262196,
+                            "meta": [
+                                {
+                                    "1": ""
+                                },
+                                {
+                                    "style": "knob"
+                                }
+                            ],
+                            "init": 0.7,
+                            "min": 0,
+                            "max": 1,
+                            "step": 0.01
+                        }
+                    ]
+                },
+                {
+                    "type": "hgroup",
+                    "label": "otherParams",
+                    "meta": [
+                        {
+                            "2": ""
+                        }
+                    ],
+                    "items": [
+                        {
+                            "type": "hslider",
+                            "label": "vibratoFrequency",
+                            "varname": "fHslider8",
+                            "shortname": "vibratoFrequency",
+                            "address": "/violin/otherParams/vibratoFrequency",
+                            "index": 262268,
+                            "meta": [
+                                {
+                                    "0": ""
+                                },
+                                {
+                                    "style": "knob"
+                                }
+                            ],
+                            "init": 6,
+                            "min": 1,
+                            "max": 10,
+                            "step": 0.01
+                        },
+                        {
+                            "type": "hslider",
+                            "label": "vibratoGain",
+                            "varname": "fHslider5",
+                            "shortname": "vibratoGain",
+                            "address": "/violin/otherParams/vibratoGain",
+                            "index": 262244,
+                            "meta": [
+                                {
+                                    "1": ""
+                                },
+                                {
+                                    "style": "knob"
+                                }
+                            ],
+                            "init": 0.5,
+                            "min": 0,
+                            "max": 1,
+                            "step": 0.01
+                        },
+                        {
+                            "type": "hslider",
+                            "label": "outGain",
+                            "varname": "fHslider0",
+                            "shortname": "outGain",
+                            "address": "/violin/otherParams/outGain",
+                            "index": 262144,
+                            "meta": [
+                                {
+                                    "2": ""
+                                },
+                                {
+                                    "style": "knob"
+                                }
+                            ],
+                            "init": 0.5,
+                            "min": 0,
+                            "max": 1,
+                            "step": 0.01
+                        }
+                    ]
+                },
+                {
+                    "type": "button",
+                    "label": "gate",
+                    "varname": "fButton0",
+                    "shortname": "gate",
+                    "address": "/violin/gate",
+                    "index": 262220,
+                    "meta": [
+                        {
+                            "3": ""
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

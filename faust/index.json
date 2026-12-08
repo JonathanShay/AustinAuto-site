@@ -1,0 +1,100 @@
+[
+  {
+    "id": "compressor",
+    "name": "Bus Compressor",
+    "description": "Stereo-linked compressor with make-up gain",
+    "kind": "Effect",
+    "path": "faust/compressor/index.js"
+  },
+  {
+    "id": "eq",
+    "name": "Three-band EQ",
+    "description": "Low shelf, sweepable mid, high shelf",
+    "kind": "Effect",
+    "path": "faust/eq/index.js"
+  },
+  {
+    "id": "flanger",
+    "name": "Flanger",
+    "description": "Stereo flanger with feedback",
+    "kind": "Effect",
+    "path": "faust/flanger/index.js"
+  },
+  {
+    "id": "greyhole",
+    "name": "Greyhole",
+    "description": "A lush, modulated diffuse delay-reverb",
+    "kind": "Effect",
+    "path": "faust/greyhole/index.js"
+  },
+  {
+    "id": "moog-filter",
+    "name": "Moog Filter",
+    "description": "Four-pole ladder low-pass with resonance",
+    "kind": "Effect",
+    "path": "faust/moog-filter/index.js"
+  },
+  {
+    "id": "overdrive",
+    "name": "Overdrive",
+    "description": "Cubic soft-clipping drive with tone and level",
+    "kind": "Effect",
+    "path": "faust/overdrive/index.js"
+  },
+  {
+    "id": "phaser",
+    "name": "Phaser",
+    "description": "Stereo four-notch phaser",
+    "kind": "Effect",
+    "path": "faust/phaser/index.js"
+  },
+  {
+    "id": "plate",
+    "name": "Dattorro Plate",
+    "description": "Jon Dattorro-s classic plate reverb",
+    "kind": "Effect",
+    "path": "faust/plate/index.js"
+  },
+  {
+    "id": "zita-reverb",
+    "name": "Zita Reverb",
+    "description": "Fons Adriaensen-s Zita reverb: a smooth, natural hall",
+    "kind": "Effect",
+    "path": "faust/zita-reverb/index.js"
+  },
+  {
+    "id": "clarinet",
+    "name": "Clarinet",
+    "description": "Physical model from the Faust physmodels library",
+    "kind": "Instrument",
+    "path": "faust/clarinet/index.js"
+  },
+  {
+    "id": "djembe",
+    "name": "Djembe",
+    "description": "Physical model from the Faust physmodels library",
+    "kind": "Instrument",
+    "path": "faust/djembe/index.js"
+  },
+  {
+    "id": "electric-guitar",
+    "name": "Electric Guitar",
+    "description": "Plucked electric guitar physical model (Faust physmodels), tuning-corrected",
+    "kind": "Instrument",
+    "path": "faust/electric-guitar/index.js"
+  },
+  {
+    "id": "nylon-guitar",
+    "name": "Nylon Guitar",
+    "description": "Physical model from the Faust physmodels library",
+    "kind": "Instrument",
+    "path": "faust/nylon-guitar/index.js"
+  },
+  {
+    "id": "violin",
+    "name": "Violin",
+    "description": "Bowed-string physical model (Faust physmodels), tuning-corrected",
+    "kind": "Instrument",
+    "path": "faust/violin/index.js"
+  }
+]

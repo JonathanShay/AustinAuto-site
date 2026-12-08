@@ -1,0 +1,20 @@
+{
+    "identifier": "fr.grame.faust.zita reverb",
+    "name": "Zita Reverb",
+    "vendor": "Faust User",
+    "description": "Fons Adriaensen-s Zita reverb: a smooth, natural hall",
+    "version": "1.0.0",
+    "apiVersion": "2.0.0",
+    "keywords": [],
+    "isInstrument": false,
+    "website": "",
+    "hasAudioInput": true,
+    "hasAudioOutput": true,
+    "hasMidiInput": true,
+    "hasMidiOutput": false,
+    "faustMeta": {
+        "poly": false,
+        "fft": false,
+        "effect": null
+    }
+}

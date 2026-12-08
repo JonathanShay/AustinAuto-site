@@ -1,0 +1,20 @@
+{
+    "identifier": "fr.grame.faust.greyhole",
+    "name": "Greyhole",
+    "vendor": "Faust User",
+    "description": "A lush, modulated diffuse delay-reverb",
+    "version": "1.0.0",
+    "apiVersion": "2.0.0",
+    "keywords": [],
+    "isInstrument": false,
+    "website": "",
+    "hasAudioInput": true,
+    "hasAudioOutput": true,
+    "hasMidiInput": true,
+    "hasMidiOutput": false,
+    "faustMeta": {
+        "poly": false,
+        "fft": false,
+        "effect": null
+    }
+}
